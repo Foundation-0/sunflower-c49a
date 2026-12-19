@@ -6,11 +6,13 @@ $$
 C_{49}=\limsup_{n\to\infty} f(n)^{1/n}>1.571689079515775735.
 $$
 
-The largest gain came from changing the returns to the two terminal states. Restrict Manan Gupta's [ten-state construction](https://github.com/mnn31/sunflower-49a/tree/009f46e28e9283743d950bc90e2525ec1cf9759f/ship/49a-v3) to states $0,1,2,3,4,6,7,8$ in that order. Of the 2,758 remaining edge entries, keep 2,430, remove 328 and add 382. The two lists from state 3 back to states 0 and 1 grow from 150 and 71 to 174 and 93. The reachable relation on these eight states is exactly the restriction of Gupta's relation. This already gives a rate above 1.571688714676892824. Seven further states give the bound above.
+The largest gain came from changing the returns to the two terminal states. Restrict Manan Gupta's [ten-state construction](https://github.com/mnn31/sunflower-49a/tree/009f46e28e9283743d950bc90e2525ec1cf9759f/ship/49a-v3) to states $0,1,2,3,4,6,7,8$ in that order. Of the 2,758 remaining edge entries, keep 2,430, remove 328 and add 382.
+
+The two lists from state 3 back to states 0 and 1 grow from 150 and 71 to 174 and 93. The reachable relation on these eight states is exactly the restriction of Gupta's relation. This already gives a rate above 1.571688714676892824. Seven further states give the bound above.
 
 ## Replay
 
-Run from this directory with Python 3 and the standard library.
+Run from the repository root with Python 3 and the standard library.
 
 ```sh
 sh replay.sh -I -B
@@ -34,7 +36,9 @@ A triple of bit strings is compatible if no coordinate has exactly two ones. Thi
 2. Follow three edges from a triple in $R$ with compatible words. The target triple is in $R$. If the three targets coincide, the sources and the words also coincide.
 3. The least relation reached from the start triples by these transitions is $R$. It contains no permutation of $011$.
 
-For three compatible walk outputs the states therefore remain in $R$ throughout. On the final states the complemented bit excludes every permutation of $001$. Since $R$ excludes the permutations of $011$, the final states agree. Apply the second fact backwards, layer by layer. All three labelled walks agree. This rules out three distinct sets forming a sunflower. It also proves injectivity, since two walks with the same output and a repeat of either one give a compatible triple.
+For three compatible walk outputs the states therefore remain in $R$ throughout. On the final states the complemented bit excludes every permutation of $001$. Since $R$ excludes the permutations of $011$, the final states agree. Apply the second fact backwards, layer by layer. All three labelled walks agree. This rules out three distinct sets forming a sunflower.
+
+It also proves injectivity, since two walks with the same output and a repeat of either one give a compatible triple.
 
 ## Growth and strict comparison
 
@@ -65,3 +69,13 @@ For each matrix, bounding every ratio $(Mv)_i/v_i$ above and below bounds its sp
 The gain in limiting rates is strictly between 0.000046390629275230 and 0.000046390629275232.
 
 [Search and attribution](SEARCH.md) describes the exchanges and the extensions. AI assisted with the search, verification programs and exposition. The replays here are automated author-side checks.
+
+## Related work
+
+[compatible-rebuild/](compatible-rebuild/README.md) records an audit. A rebuild that left out every entry taken from Du and Wright certified only a rate above 1.571678226425072701. The bound above relies on their adapted data, and the audit shows how much that data contributes.
+
+## Licence
+
+The repository as a whole is under [CC BY-NC-SA 4.0](LICENSE). This is because `automaton.txt` and `gupta.txt` adapt data released under that licence by G. Du and Devin Wright. You may share and adapt the repository for non-commercial use, with credit, under the same licence.
+
+Two parts keep their own notices. Will Kirschenman's 15-bit blocks carry the MIT notice, and Manan Gupta's data carry a CC0 dedication. [NOTICE](NOTICE) lists each source with the exact commit and the full MIT text.
