@@ -1,0 +1,58 @@
+Notices for sunflower-c49a
+
+This repository as a whole is under CC BY-NC-SA 4.0 (see LICENSE), because
+automaton.txt and gupta.txt adapt data released under that licence. The
+sources below keep their own notices. Links point to the exact commits used.
+
+1. G. Du. Licence: CC BY-NC-SA 4.0.
+   Ten-state construction, layer and growth argument:
+   https://github.com/math-optimization-problems/c49a-sunflower-capacity/tree/a7563fdafec40418d496b1ec5aed1db43f855763/lower-bound-lean
+   The edge data in automaton.txt adapts this work. Changes: entries were
+   removed and added by the exchange and extension search described in
+   SEARCH.md, and states were added.
+
+2. Devin Wright. Licence: CC BY-NC-SA 4.0.
+   Extension that supplies the relation and certificate format:
+   https://github.com/d3lefts/d3lefts/tree/80b7e53512d28f46d536c2565ca1b516752b4fa1/research/optimization-constants/2026-12-17/49a
+   The edge data in automaton.txt adapts this work. Changes: as for Du above.
+
+3. Will Kirschenman. Licence: MIT.
+   Four-state walk that supplies the 15-bit blocks and the endpoint convention:
+   https://github.com/willk30/optimization-certificates/tree/44f4759345d070c369faa4b25e743f8c84701044/c49a-sunflower-15bit
+   His replay data carry this notice, reproduced as published:
+
+   MIT License
+
+   Copyright (c) 2026 Will Kirschenman
+
+   Permission is hereby granted, free of charge, to any person obtaining a copy
+   of this software and associated documentation files (the "Software"), to deal
+   in the Software without restriction, including without limitation the rights
+   to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+   copies of the Software, and to permit persons to whom the Software is
+   furnished to do so, subject to the following conditions:
+
+   The above copyright notice and this permission notice shall be included in all
+   copies or substantial portions of the Software.
+
+   THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+   IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+   FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+   AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+   LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+   OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+   SOFTWARE.
+
+4. Manan Gupta. Licence: CC0 (public domain dedication).
+   gupta.txt is his automaton, unchanged:
+   https://github.com/mnn31/sunflower-49a/blob/009f46e28e9283743d950bc90e2525ec1cf9759f/ship/49a-v3/certificate/automaton.txt
+   CC0 notice for his set lists and certificate data:
+   https://github.com/mnn31/sunflower-49a/blob/009f46e28e9283743d950bc90e2525ec1cf9759f/LICENSE
+   His notices for the earlier contributions:
+   https://github.com/mnn31/sunflower-49a/blob/4620c3bfea0f2191023426e3cb5e6d4dea30e005/ship/49a-v3-lean/THIRD_PARTY_NOTICES-upstream.md
+   Nakul Tiruviluamala's 14-state result (https://github.com/theslyprofessor/sunflower-capacity-c49a/tree/cb72275c3aeb4e6025558d23338acf19b9088d12)
+   motivated adding states. No data from it is used.
+
+The Python programs in this repository (certify.py, count.py, verify.py and
+compatible-rebuild/tools) and the C programs in compatible-rebuild/gen were
+written for this work. They are covered by the repository licence.
